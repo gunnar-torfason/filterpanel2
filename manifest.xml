@@ -7,10 +7,10 @@
 -->
 <OfficeApp xmlns="http://schemas.microsoft.com/office/appforoffice/1.1" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bt="http://schemas.microsoft.com/office/officeappbasictypes/1.0" xmlns:ov="http://schemas.microsoft.com/office/taskpaneappversionoverrides" xsi:type="TaskPaneApp">
   <Id>3e7a4fa3-1814-4fe6-a7fe-79e8c8b416e5</Id>
-  <Version>2.0.0.0</Version>
+  <Version>2.0.1.0</Version>
   <ProviderName>gunnar-torfason</ProviderName>
   <DefaultLocale>en-US</DefaultLocale>
-  <DisplayName DefaultValue="Filter Panel 2.0.0-poc (test site)"/>
+  <DisplayName DefaultValue="Filter Panel 2.0.1-poc (test site)"/>
   <Description DefaultValue="Filter Panel 2 (proof of concept): a filter panel that remembers your filter, for any sheet filter or table."/>
   <IconUrl DefaultValue="https://gunnar-torfason.github.io/filterpanel2/assets/funnel-32.png"/>
   <HighResolutionIconUrl DefaultValue="https://gunnar-torfason.github.io/filterpanel2/assets/funnel-64.png"/>
